@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8080/admin/venues/Suresh Theater
+method: GET
+headers:
+  X-Admin-Key: Book-Karo
+order: 3000

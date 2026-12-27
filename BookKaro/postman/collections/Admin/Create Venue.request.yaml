@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:8080/admin/venues
+method: POST
+headers:
+  X-Admin-Key: Book-Karo
+body:
+  type: json
+  content: "{\r
+
+    \t\"name\": \"Suresh Theater\",\r
+
+    \t\"city\": \"Hyderabad\",\r
+
+    \t\"address\": \"Gachibowli\",\r
+
+    \t\"pinCode\": 4982\r
+
+    }"
+order: 1000

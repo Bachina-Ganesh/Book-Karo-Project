@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:8080/admin/screens?venueName=Ganesh Theater
+method: POST
+queryParams:
+  venueName: Ganesh Theater
+body:
+  type: json
+  content: "{\r\n\t\"screenName\": \"A1\"\r\n}"
+order: 1000

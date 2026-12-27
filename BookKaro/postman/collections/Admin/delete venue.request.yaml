@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8080/admin/venues?venueName=Ganesh Theater
+method: DELETE
+queryParams:
+  venueName: Ganesh Theater
+order: 2000

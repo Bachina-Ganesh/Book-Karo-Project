@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8080/admin/venues
+method: GET
+headers:
+  X-Admin-Key: Book-Karo
+order: 4000
