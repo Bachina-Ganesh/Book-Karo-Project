@@ -43,5 +43,11 @@ public class AdminVenueController {
         return this.venueService.getAllVenues();
     }
 
+    @PutMapping("/{id}")
+    @ResponseStatus(HttpStatus.OK)
+    public VenueResponse updateVenue(@PathVariable Long id, @Valid @RequestBody VenueRequest venueRequest) {
+        return this.venueService.updateVenue(id, venueRequest);
+    }
+
 
 }
